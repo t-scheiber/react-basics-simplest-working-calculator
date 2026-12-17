@@ -17,11 +17,11 @@ All state lives in `src/App.jsx`: a `result` number, an `error` string and a ref
 ## Stack
 
 - React 19.3.1, written in JSX in `src/App.jsx` and `src/index.jsx`.
-- Vite 8.3.8 for the dev server and the production build, with `@vitejs/plugin-react`.
+- Vite 8.4.3 for the dev server and the production build, with `@vitejs/plugin-react`.
 - TypeScript 6.0.3 type-checks the JavaScript files listed in `tsconfig.json`. It emits no files.
 - Jest 30.5.2 with jsdom, ts-jest and React Testing Library.
-- ESLint 10.14.0, with the React hooks rules applied to `src/`.
-- `serve` 14.2.7 serves the built files in production.
+- ESLint 10.17.0, with the React hooks rules applied to `src/`.
+- `serve` 14.2.8 serves the built files in production.
 
 ## Run it
 
